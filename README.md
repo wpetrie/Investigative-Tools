@@ -26,6 +26,7 @@ The site is hosted via GitHub Pages:
 | Tool | Color |
 |------|-------|
 | OSINT Industries | Light Blue |
+| UserSearch | Teal |
 | MaxMind GeoIP | Light Violet |
 | SEARCH.org | White |
 | Bell Business Portal | Blue |
